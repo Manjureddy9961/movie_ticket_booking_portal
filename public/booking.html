@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Book Tickets &middot; Movie Ticket Booking Portal</title>
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+  <div class="container">
+    <div class="topbar">
+      <a class="brand" href="/">Reel&nbsp;House</a>
+      <div class="nav-links">
+        <a class="btn btn-ghost" href="/bookings.html">View Bookings</a>
+        <button class="btn btn-ghost" id="logout-btn" type="button">Log out</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="ticket-box"></div>
+
+  <div class="form-card">
+    <h2>Book Your Tickets</h2>
+    <p class="sub">Fill in your details to reserve seats for the show.</p>
+
+    <div id="alert-box"></div>
+
+    <form id="booking-form">
+      <div class="field">
+        <label for="customer_name">Customer Name</label>
+        <input type="text" id="customer_name" name="customer_name" required />
+      </div>
+      <div class="field">
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" required />
+      </div>
+      <div class="field">
+        <label for="movie_name">Select Movie</label>
+        <select id="movie_name" name="movie_name" required>
+          <option value="Interstellar Odyssey">Interstellar Odyssey</option>
+          <option value="The Last Frame">The Last Frame</option>
+          <option value="Neon Nights">Neon Nights</option>
+          <option value="Silent Echoes">Silent Echoes</option>
+          <option value="Beyond the Horizon">Beyond the Horizon</option>
+          <option value="Midnight Reel">Midnight Reel</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="seats">Number of Seats</label>
+        <input type="number" id="seats" name="seats" min="1" max="20" value="1" required />
+      </div>
+      <div class="field">
+        <label for="booking_date">Booking Date</label>
+        <input type="date" id="booking_date" name="booking_date" required />
+      </div>
+      <button class="btn btn-primary btn-block" type="submit">Book Ticket</button>
+    </form>
+  </div>
+
+  <script src="/js/booking.js"></script>
+</body>
+</html>
